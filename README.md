@@ -1,5 +1,5 @@
 # Financial-computing-Python
-Financial calcilations tools
+Financial calculations tools
 # Compound Interest Calculator
 A Python-based compound interest calculator for financial calculations.
 
