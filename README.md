@@ -17,7 +17,7 @@ A Python-based compound interest calculator for financial calculations.
 5. Get final return
 
 ## Example
-##Face value: 5000 Interest (if 4% input 0.04): 0.03Years: 4Final return: 5627.54
+Face value: 5000 Interest (if 4% input 0.04): 0.03Years: 4Final return: 5627.54
 
 ## Code Structure
 - `compound_interest()`: Core calculation function
